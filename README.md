@@ -300,7 +300,7 @@ Storico produzione con dati meteo correlati
       "kwh_prodotti": 4600.00,
       "ore_funzionamento": 13.1,
       "performance_ratio": 0.878,
-      "irraggiamento": 26.61
+      "irraggiamento": 26.61\ù
     }
   ]
 }
